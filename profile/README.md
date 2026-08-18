@@ -1,16 +1,23 @@
 <p align="center">
-  <picture>
+  <picture style="margin-down: 1rem">
     <img src="./logo.svg" alt="Agenvoy" width="320">
   </picture>
 </p>
 
 <p align="center">
-  <strong>A local AI Agent & MCP server that builds its own tools</strong>
+  <strong>Self-hosted AI agent harness that builds, tests, and reuses its own tools</strong>
 </p>
 
 <p align="center">
-  Agenvoy runs entirely on your machine.<br>
-  Turn one sentence into a working tool — it builds, tests, schedules, and exposes it via MCP.
+  Open source, single Go binary. Runs on your own machine, handles multi-step work, searches local files,<br>
+  schedules recurring tasks, and shares its sandboxed tool library with Claude Code, Codex,<br>
+  and any other MCP client.
+</p>
+
+<p align="center">
+<a href="https://trendshift.io/repositories/41899?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-41899" target="_blank" rel="noopener noreferrer">
+<img src="https://trendshift.io/api/badge/trendshift/repositories/41899/daily?language=Go" alt="agenvoy%2FAgenvoy | Trendshift" width="250" height="55"/>
+</a>
 </p>
 
 <p align="center">
