@@ -28,9 +28,9 @@
 
 ---
 
-### Core Capabilities
+## Why Agenvoy
 
-- **One-sentence tool creation** — Missing tools are written, tested, and scheduled automatically.
-- **MCP Server** — The tool library is simultaneously available to Agenvoy, Claude Code, Codex, and other agents.
-- **Local-first** — All computation and data stay on your machine.
-- **Multi-step workflows** — File search, scheduled tasks, and memory management handled in one place.
+- **Self-extending tools** — builds the missing tool instead of stopping
+- **One sandboxed tool library** — shared across Agenvoy, Claude Code, Codex, and more
+- **Self-hosted execution** — scheduling, memory, and file search on your own machine
+- **Agent app and MCP server** — the same binary is both
