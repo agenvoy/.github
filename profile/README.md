@@ -24,12 +24,8 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/pardnchiu/agenvoy?include_prereleases&style=for-the-badge" alt="License"></a>
 </p>
 
-<p align="center">
-  <strong>English</strong> · <a href="./doc/README.zh.md">繁體中文</a> · <a href="https://agenvoy.com/">Docs</a>
-</p>
-
 > [!NOTE]
-> Agenvoy is currently in a review-and-cleanup period. File-by-file progress: [Optimization Progress](./doc/optimization.md).
+> From v1.6.4 on, WebUI and TUI changes are made mainly with LLM assistance; the maintainer focuses on the harness core.
 
 ## Quick start
 
@@ -42,7 +38,7 @@
    The installer opens the TUI and starts the daemon when it finishes; run `agen` to open it again later.
 2. **Add a model** — type `/model add` and sign in with a subscription you already have (Copilot, ChatGPT, Claude) or paste an API key.
 
-Then just ask. New here? [From Copilot sign-in to first answer in 5 minutes](https://agenvoy.com/quickstart).
+Then just ask. New here? [From Copilot sign-in to first answer in 5 minutes](https://agenvoy.com/quickstart-install).
 
 <details>
 <summary><strong>macOS</strong></summary>
